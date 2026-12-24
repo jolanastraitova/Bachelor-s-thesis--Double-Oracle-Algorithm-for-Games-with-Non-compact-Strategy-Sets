@@ -1,4 +1,4 @@
-# Bachelor's Thesis – The Double Oracle Algorithm for Non-Compact Strategy Sets
+# Bachelor's Thesis – Double Oracle Algorithm for Games with Non-Compact Strategy Sets
 
 This repository contains my bachelor's thesis written as part of the Bachelor's degree in General Mathematics at the Faculty of Mathematics and Physics, Charles University.
 
@@ -6,13 +6,7 @@ This is the revised version of the thesis, updated based on comments from the su
 
 ## Abstract
 
-The Double Oracle algorithm is a method for finding an equilibrium of a game. It works by repeatedly solving smaller versions of the original game and adding new strategies based on the players' best responses.
-
-Convergence of the algorithm is known for infinite continuous two-player zero-sum games with compact strategy sets. This thesis studies whether the algorithm can be extended to games with non-compact strategy sets.
-
-The main challenges are the existence of an equilibrium, the existence of best responses, and the convergence of sequences of probability measures.
-
-Using results from existing literature, we give sufficient conditions for the existence of equilibria and best responses. We also prove a new result showing that, if one of the strategy sets is compact, the key conditions for these two existence results are equivalent.
+The Double Oracle algorithm computes an equilibrium of a game by iteratively finding an equilibrium of a subgame and updating strategy sets via best responses to the current equilibrium. Convergence is known for infinite continuous two-player zero-sum games with compact strategy sets. This thesis studies an extension to infinite continuous two-player zero-sum games with non-compact strategy sets. The main obstacles are existence of an equilibrium, existence of best responses, and existence of a weakly convergent subsequence in a sequence of probability measures. We apply literature to state sufficient conditions for existence of an equilibrium and of best responses. We show as a novel corollary that if one of the strategy sets is compact, then the key assumptions for existence of a solution and existence of best responses are equivalent. We address the possible convergence of the algorithm.
 
 ## Structure of the Thesis
 
